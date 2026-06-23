@@ -1,0 +1,81 @@
+updated_at: "2026-06-23"
+window:
+  from: "2025-06-23"
+  to: "2026-06-23"
+themes:
+  - ontology_as_operating_model
+  - ontology_guided_agents
+  - governed_actions
+  - intelligent_approval
+  - ontology_guided_kg_construction
+  - shacl_validation
+projects:
+  - name: TrustGraph
+    url: https://github.com/trustgraph-ai/trustgraph
+    category: graph_agent_infra
+    maturity_signal: high
+    relevance_to_approval: high
+    notes: Context graph and ontology-aware AI infrastructure; useful for graph-first agent context.
+  - name: Operational Semantics Lab
+    url: https://github.com/rmax-ai/operational-semantics-lab
+    category: governed_agent_actions
+    maturity_signal: prototype
+    relevance_to_approval: very_high
+    notes: Directly models ontology, policy, approval, and provenance.
+  - name: Symbio
+    url: https://github.com/854875058/Symbio
+    category: multi_agent_runtime
+    maturity_signal: emerging
+    relevance_to_approval: high
+    notes: DAG, ontology memory, HITL, MCP, observability; promising but new.
+  - name: Hephaestus
+    url: https://github.com/agentlas-ai/Hephaestus
+    category: agent_os
+    maturity_signal: emerging
+    relevance_to_approval: medium_high
+    notes: Local ontology, memory, security gates, A2A routing.
+  - name: Agent Swarm
+    url: https://github.com/VIVEHACKER/agent-swarm
+    category: agent_orchestration
+    maturity_signal: prototype
+    relevance_to_approval: medium_high
+    notes: Mentions ontology routing and human approval gates.
+  - name: Cortex
+    url: https://github.com/abbacusgroup/Cortex
+    category: ontology_memory
+    maturity_signal: emerging
+    relevance_to_approval: medium_high
+    notes: OWL-RL, SPARQL graph, SQLite, MCP tools for agent memory.
+  - name: OrionBelt Ontology Builder
+    url: https://github.com/ralforion/orionbelt-ontology-builder
+    category: ontology_workbench
+    maturity_signal: medium
+    relevance_to_approval: medium
+    notes: Browser-based OWL/SKOS workbench; useful for approval ontology studio.
+  - name: OntoGPT
+    url: https://github.com/monarch-initiative/ontogpt
+    category: ontology_guided_extraction
+    maturity_signal: medium
+    relevance_to_approval: medium_high
+    notes: Useful for extracting structured facts from text into ontology-defined slots.
+papers:
+  - title: Ontology-to-tools compilation for executable semantic constraint enforcement in LLM agents
+    url: https://arxiv.org/abs/2602.03439
+    year: 2026
+    relevance_to_approval: very_high
+    notes: Compile ontology into agent tools so semantic constraints are enforced at action time.
+  - title: ODKE+ style ontology-guided LLM knowledge graph construction
+    url: https://arxiv.org/abs/2509.04696
+    year: 2025
+    relevance_to_approval: high
+    notes: Use ontology to guide extraction and KG construction from text.
+design_patterns:
+  - name: ontology_operating_model
+    description: Business objects, actions, permissions, and state transitions live in an ontology layer.
+  - name: governed_action_gateway
+    description: Agents propose actions; policy, evidence, approval, and audit gates decide executability.
+  - name: ontology_guided_extraction
+    description: LLM extracts facts into ontology-defined classes and relations, then validators check output.
+  - name: semantic_validation
+    description: SHACL shapes produce deterministic pass/fail reports that agents can explain.
+
